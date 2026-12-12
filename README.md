@@ -1,16 +1,18 @@
-## Hi there 👋
+I'm Sorin Neagu, also known as SCHEMA — a Romanian software developer, tech entrepreneur, founder and co-founder of multiple digital ventures.
 
-<!--
-**SorinSchema/SorinSchema** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+With over 5 years of client work and 36+ projects developed, I specialize in building scalable software platforms, AI-powered applications, intelligent automation systems and secure digital infrastructures.
 
-Here are some ideas to get you started:
+**My experience extends beyond software development into product architecture, entrepreneurship and business strategy.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured ventures & projects
+
+- **Global&Business** — B2B marketplace and digital business ecosystem.
+- **Fabrica de Coduri** — Co-Founder.
+- **MegaX.ro** — Founder, AI-powered content creation platform.
+- **Digital Keep** — Founder, digital solutions and software development.
+- **SCHEMA-AI** — Artificial intelligence project.
+- **SocialFleet** — AI-powered social media automation.
+
+My mission is to transform ambitious ideas into technology that creates real-world value.
+
+**I don't just write code. I build products.**
