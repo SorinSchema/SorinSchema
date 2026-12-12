@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="SCHEMA — Sorin Neagu. Software developer, tech entrepreneur and product builder. 36+ projects developed, 5+ years of client work." width="100%" />
+  <img src="/header.svg" alt="SCHEMA — Sorin Neagu. Software developer, tech entrepreneur and product builder. 36+ projects developed, 5+ years of client work." width="100%" />
   <br />
   <a href="https://github.com/SorinSchema"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-SorinSchema-101827?style=flat-square&logo=github&logoColor=white" /></a>
   <a href="https://instagram.com/sorin_schema"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-sorin__schema-101827?style=flat-square&logo=instagram&logoColor=white" /></a>
@@ -17,14 +17,14 @@ With **36+ projects developed** and **5+ years of client work**, I focus on buil
 ## 02 / Selected ventures & projects
 
 <div align="center">
-  <a href="https://globalsbusiness.com"><img src="assets/global-business.svg" width="48%" alt="Global&Business — B2B marketplace and digital business ecosystem" /></a>
-  <img src="assets/fabrica.svg" width="48%" alt="Fabrica de Coduri — Co-Founder, software development" />
+  <a href="https://globalsbusiness.com"><img src="/global-business.svg" width="48%" alt="Global&Business — B2B marketplace and digital business ecosystem" /></a>
+  <img src="/fabrica.svg" width="48%" alt="Fabrica de Coduri — Co-Founder, software development" />
   <br />
-  <a href="https://megax.ro"><img src="assets/megax.svg" width="48%" alt="MegaX.ro — Founder, AI-powered content tools" /></a>
-  <a href="https://digital-keep.com"><img src="assets/digital-keep.svg" width="48%" alt="Digital Keep — Founder, digital products and solutions" /></a>
+  <a href="https://megax.ro"><img src="/megax.svg" width="48%" alt="MegaX.ro — Founder, AI-powered content tools" /></a>
+  <a href="https://digital-keep.com"><img src="/digital-keep.svg" width="48%" alt="Digital Keep — Founder, digital products and solutions" /></a>
   <br />
-  <img src="assets/schema-ai.svg" width="48%" alt="SCHEMA-AI — Artificial intelligence project" />
-  <img src="assets/socialfleet.svg" width="48%" alt="SocialFleet — AI-assisted social media automation" />
+  <img src="/schema-ai.svg" width="48%" alt="SCHEMA-AI — Artificial intelligence project" />
+  <img src="/socialfleet.svg" width="48%" alt="SocialFleet — AI-assisted social media automation" />
 </div>
 
 ## 03 / Engineering focus
@@ -52,5 +52,5 @@ Open to software engineering, product collaborations and ambitious digital proje
 <div align="center">
   <a href="https://github.com/SorinSchema">GitHub</a> · <a href="https://instagram.com/sorin_schema">Instagram</a>
   <br /><br />
-  <img src="assets/footer.svg" width="100%" alt="SCHEMA — Build with purpose." />
+  <img src="/footer.svg" width="100%" alt="SCHEMA — Build with purpose." />
 </div>
