@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/header.svg" alt="SCHEMA — Sorin Neagu. Software developer, tech entrepreneur and product builder. 36+ projects developed, 5+ years of client work." width="100%" />
+  <img src="/header.svg" alt="SCHEMA1337 — Sorin Neagu. Software developer, tech entrepreneur and product builder. 36+ projects developed, 5+ years of client work." width="100%" />
   <br />
   <a href="https://github.com/SorinSchema"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-SorinSchema-101827?style=flat-square&logo=github&logoColor=white" /></a>
   <a href="https://instagram.com/sorin_schema"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-sorin__schema-101827?style=flat-square&logo=instagram&logoColor=white" /></a>
@@ -8,7 +8,7 @@
 
 ## 01 / About
 
-I'm **Sorin Neagu**, also known as **SCHEMA** — a Romanian software developer, tech entrepreneur and digital product builder.
+I'm **Sorin Neagu**, also known as **SCHEMA1337** — a Romanian software developer, tech entrepreneur and digital product builder.
 
 With **36+ projects developed** and **5+ years of client work**, I focus on building secure, scalable software, AI-powered applications and digital business ecosystems. My work spans product development, engineering, automation and entrepreneurship.
 
@@ -39,18 +39,12 @@ With **36+ projects developed** and **5+ years of client work**, I focus on buil
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css,react,nextjs,nodejs,postgres,redis,docker,linux,git,github,vercel&amp;perline=8" alt="Selected development technologies" />
 </div>
 
-## 04 / Engineering activity
-
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=SorinSchema&amp;bg_color=0d1420&amp;color=a9b8cb&amp;line=70b1ff&amp;point=e6f0ff&amp;area=true&amp;area_color=204b82&amp;hide_border=true&amp;custom_title=Contribution%20activity" alt="GitHub contribution activity graph" />
-</div>
-
-## 05 / Let's build something
+## 04 / Let's build something
 
 Open to software engineering, product collaborations and ambitious digital projects.
 
 <div align="center">
   <a href="https://github.com/SorinSchema">GitHub</a> · <a href="https://instagram.com/sorin_schema">Instagram</a>
   <br /><br />
-  <img src="/footer.svg" width="100%" alt="SCHEMA — Build with purpose." />
+  <img src="/footer.svg" width="100%" alt="SCHEMA1337 — Build with purpose." />
 </div>
